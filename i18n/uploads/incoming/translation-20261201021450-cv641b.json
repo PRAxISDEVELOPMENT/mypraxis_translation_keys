@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "source": "frontend-editor",
+  "entries": [
+    {
+      "nl": "VRAAGTESTHIER",
+      "fr": "VRAAGTESTICI",
+      "en": "ASKQUESTIONCI",
+      "requestedNamespace": "common",
+      "notes": "TESTING PEN"
+    }
+  ]
+}

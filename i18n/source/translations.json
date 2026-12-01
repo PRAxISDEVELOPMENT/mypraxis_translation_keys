@@ -26859,7 +26859,7 @@
   },
   {
     "key": "common.commercialActionActiveShare",
-    "nl": "Aandeel actieve acties ",
+    "nl": "Aandeel actieve acties",
     "fr": "Part des actions actives",
     "en": "Share of active promotions",
     "applications": ["mypraxis_web"]

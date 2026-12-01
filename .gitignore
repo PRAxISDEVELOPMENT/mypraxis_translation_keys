@@ -3,3 +3,6 @@ node_modules/
 npm-debug.log*
 .cloudflare-assets/
 .wrangler/
+.dev.vars*
+.env
+.env.*

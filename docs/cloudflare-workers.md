@@ -34,14 +34,41 @@ First push the repository changes containing `wrangler.jsonc` and
 6. Wait until the production deployment succeeds.
 7. Open all three fixed URLs and confirm that they return JSON.
 
-Wrangler reads `wrangler.jsonc` and deploys `.cloudflare-assets/` as one static
-asset deployment. `_headers` enables cross-origin reads and forces clients to
-revalidate JSON instead of keeping an old browser-cache copy.
+Wrangler reads `wrangler.jsonc` and deploys the editor Worker with the static
+files in `.cloudflare-assets/`. For locale files, `_headers` enables
+cross-origin reads and instructs browsers to revalidate their cached JSON.
 
 The repository pins Wrangler as a development dependency and records its dependency
 tree in `package-lock.json`. Cloudflare installs it during `npm ci`; the deploy
 script runs that local executable without downloading packages through `npx`.
 Keep development dependencies enabled in the Cloudflare build environment.
+
+## Translation Editor Setup
+
+The web and desktop editors reuse the Firebase session for requests to
+`/api/translation-editor/`. The Worker verifies the Firebase ID token and
+checks the user's current internal administrator role in the existing PRAxIS
+operator API before calling GitHub. Locale JSON URLs stay public.
+
+1. Revoke the original front-end token in GitHub.
+2. Deploy the Worker code by pushing these changes to the production branch
+   connected to Cloudflare. Cloudflare enables runtime secrets once a Worker
+   script is deployed. `wrangler.jsonc` supplies the Firebase project ID used
+   by the web and desktop apps.
+3. Open **Workers & Pages → praxis-translations → Settings → Variables and
+   Secrets → Add**. Add `GITHUB_TOKEN` as a **Secret**, then select **Deploy**.
+   Use a fine-grained token scoped to this repository with **Contents: Read
+   and write**, **Pull requests: Read and write**, and **Actions: Read**.
+
+Remove the old GitHub credential from the saved `MYPRAXIS_BUILD_ENV` in the
+web repository and from any local build environment that still contains it.
+Deploy the updated web and desktop apps after the Worker has its secret.
+
+Before releasing, use an approved account to load the editor, save an existing
+translation, submit a new key proposal, and confirm the workflow status and
+refreshed locale text. Repeat in the web and desktop apps. Confirm that an
+authenticated account without the internal administrator role gets HTTP 403, that the public
+locale JSON still loads, and that release bundles contain no GitHub token.
 
 ## GitHub Verification Setup
 

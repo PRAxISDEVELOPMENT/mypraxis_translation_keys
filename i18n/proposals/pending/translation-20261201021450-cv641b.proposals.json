@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "proposalBatchId": "translation-20261201021450-cv641b.proposals",
+  "status": "pending-review",
+  "createdAt": "2026-12-01T02:15:06.455Z",
+  "source": {
+    "uploadFile": "i18n/uploads/incoming/translation-20261201021450-cv641b.json",
+    "reportFile": "i18n/artifacts/reports/translation-20261201021450-cv641b.report.json",
+    "proposalCount": 1
+  },
+  "review": {
+    "required": true,
+    "instructions": "Edit the proposedEntry block for each proposal in this file when the key, applications, or locale text needs adjustment before merge."
+  },
+  "proposals": [
+    {
+      "proposalId": "translation-20261201021450-cv641b.proposal-01",
+      "source": {
+        "uploadEntryIndex": 1
+      },
+      "review": {
+        "requestedNamespace": "common",
+        "suggestedKey": "common.askquestionci",
+        "suggestedNamespace": "common",
+        "confidence": "requested",
+        "reason": "Upload explicitly requested namespace \"common\"."
+      },
+      "originalEntry": {
+        "nl": "VRAAGTESTHIER",
+        "fr": "VRAAGTESTICI",
+        "en": "ASKQUESTIONCI",
+        "notes": "TESTING PEN",
+        "requestedNamespace": "common"
+      },
+      "proposedEntry": {
+        "key": "common.askquestionci",
+        "nl": "VRAAGTESTHIER",
+        "fr": "VRAAGTESTICI",
+        "en": "ASKQUESTIONCI",
+        "applications": [
+          "mypraxis_web"
+        ],
+        "notes": "TESTING PEN"
+      }
+    }
+  ]
+}

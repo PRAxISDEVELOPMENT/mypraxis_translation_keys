@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "command": "prepare",
+  "createdAt": "2026-12-01T02:15:06.420Z",
+  "inputFile": "i18n/uploads/incoming/translation-20261201021450-cv641b.json",
+  "summary": {
+    "totalEntries": 1,
+    "directUpdates": 0,
+    "appliedDirectUpdates": 0,
+    "proposals": 1,
+    "skipped": 0,
+    "errors": 0
+  },
+  "directUpdates": [],
+  "proposals": [
+    {
+      "type": "proposal",
+      "index": 1,
+      "suggestedKey": "common.askquestionci",
+      "suggestedNamespace": "common",
+      "confidence": "requested",
+      "reason": "Upload explicitly requested namespace \"common\".",
+      "submittedEntry": {
+        "nl": "VRAAGTESTHIER",
+        "fr": "VRAAGTESTICI",
+        "en": "ASKQUESTIONCI",
+        "notes": "TESTING PEN",
+        "requestedNamespace": "common"
+      },
+      "proposedEntry": {
+        "key": "common.askquestionci",
+        "nl": "VRAAGTESTHIER",
+        "fr": "VRAAGTESTICI",
+        "en": "ASKQUESTIONCI",
+        "applications": [
+          "mypraxis_web"
+        ],
+        "notes": "TESTING PEN"
+      },
+      "reviewRequired": true
+    }
+  ],
+  "skipped": [],
+  "errors": []
+}

@@ -8,6 +8,9 @@
   "vars": {
     "FIREBASE_PROJECT_ID": "mypraxis-3767d"
   },
+  "secrets": {
+    "required": ["GITHUB_TOKEN"]
+  },
   "assets": {
     "directory": "./.cloudflare-assets",
     "binding": "ASSETS",

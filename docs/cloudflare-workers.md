@@ -50,15 +50,18 @@ The web and desktop editors reuse the Firebase session for requests to
 checks the user's current internal administrator role in the existing PRAxIS
 operator API before calling GitHub. Locale JSON URLs stay public.
 
-1. Revoke the original front-end token in GitHub.
-2. Deploy the Worker code by pushing these changes to the production branch
-   connected to Cloudflare. Cloudflare enables runtime secrets once a Worker
-   script is deployed. `wrangler.jsonc` supplies the Firebase project ID used
-   by the web and desktop apps.
-3. Open **Workers & Pages → praxis-translations → Settings → Variables and
-   Secrets → Add**. Add `GITHUB_TOKEN` as a **Secret**, then select **Deploy**.
-   Use a fine-grained token scoped to this repository with **Contents: Read
-   and write**, **Pull requests: Read and write**, and **Actions: Read**.
+For an existing Worker, open **Workers & Pages → praxis-translations → Settings →
+Variables and Secrets → Add**. Add `GITHUB_TOKEN` as a **Secret** in **Production**,
+then select **Add variable and deploy**. Use a fine-grained token scoped to this
+repository with **Contents: Read and write**, **Pull requests: Read and write**,
+and **Actions: Read**. Revoke the original front-end token in GitHub.
+
+Wrangler preserves the encrypted secret on subsequent deploys. A regular dashboard
+variable can be overwritten by the next deploy. `wrangler.jsonc` declares the
+required secret by name and supplies the Firebase project ID. Deploys fail if the
+required binding is missing. For the first deployment of a new Worker, supply the
+secret with `wrangler deploy --secrets-file <path-to-file>` using a local file kept
+outside the repository.
 
 Remove the old GitHub credential from the saved `MYPRAXIS_BUILD_ENV` in the
 web repository and from any local build environment that still contains it.

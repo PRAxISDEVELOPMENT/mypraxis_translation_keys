@@ -47,8 +47,10 @@ Keep development dependencies enabled in the Cloudflare build environment.
 
 The web and desktop editors reuse the Firebase session for requests to
 `/api/translation-editor/`. The Worker verifies the Firebase ID token and
-checks the user's current internal administrator role in the existing PRAxIS
-operator API before calling GitHub. Locale JSON URLs stay public.
+reads `account.INTERNAL.roleTemplateId` from that user's Firestore document before
+calling GitHub. Template `1` matches the MyPRAxIS `internal_admin` role. Firestore
+rules allow users to read their own document and protect the `account` field from
+client writes. Locale JSON URLs stay public.
 
 For an existing Worker, open **Workers & Pages → praxis-translations → Settings →
 Variables and Secrets → Add**. Add `GITHUB_TOKEN` as a **Secret** in **Production**,

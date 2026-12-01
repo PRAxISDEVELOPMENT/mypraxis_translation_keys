@@ -10,7 +10,13 @@ const env = {
   ASSETS: { fetch: () => Response.json({ translated: 'Hallo' }) }
 };
 const sha = 'a'.repeat(40);
-const adminOperator = { user_uuid: 'editor-uid', domain: 'praxis-group.eu', role_template_id: 1 };
+function accountDocument(roleTemplateId, accountType = 'INTERNAL') {
+  return Response.json({ fields: {
+    account: { mapValue: { fields: {
+      [accountType]: { mapValue: { fields: { roleTemplateId } } }
+    } } }
+  } });
+}
 const uploadId = 'translation-20261201120000-ab12cd';
 const branch = `translation_proposals/${uploadId}`;
 let worker;
@@ -52,7 +58,7 @@ async function signIn(fields = {}) {
   return `${header}.${claims}.${Buffer.from(signature).toString('base64url')}`;
 }
 
-function respondToGitHub(t, respond, readOperators = () => Response.json([adminOperator])) {
+function respondToGitHub(t, respond, readAccount = () => accountDocument({ integerValue: '1' })) {
   t.mock.method(globalThis, 'fetch', (input, options) => {
     const url = new URL(input);
     assert.equal(options.redirect, 'manual');
@@ -60,13 +66,15 @@ function respondToGitHub(t, respond, readOperators = () => Response.json([adminO
       return Response.json({ keys: [publicKey] }, { headers: { 'Cache-Control': 'max-age=300' } });
     }
 
-    if (url.hostname === 'apiv2-internal.praxis-group.eu') {
-      assert.equal(url.pathname, '/crm/data/operators');
-      assert.equal(options.headers.Application, 'MYPRAXIS');
-      assert.match(options.headers.Authorization, /^Bearer ey/);
+    if (url.hostname === 'firestore.googleapis.com') {
+      const token = options.headers.Authorization;
+      assert.match(token, /^Bearer ey/);
+      const { sub } = JSON.parse(Buffer.from(token.split('.')[1], 'base64url'));
+      assert.equal(url.pathname, `/v1/projects/${projectId}/databases/(default)/documents/users/${sub}`);
+      assert.equal(url.searchParams.get('mask.fieldPaths'), 'account.INTERNAL.roleTemplateId');
       assert.equal(options.cache, 'no-store');
 
-      return readOperators();
+      return readAccount(sub);
     }
 
     assert.equal(url.origin, 'https://api.github.com');
@@ -96,13 +104,14 @@ test('locale files remain public and the editor answers CORS preflights', async 
 
 test('rejects missing, invalid and unauthorized Firebase logins before calling GitHub', async (t) => {
   let githubCalls = 0;
-  let directoryCalls = 0;
+  let accountReads = 0;
   respondToGitHub(t, () => {
     githubCalls += 1;
     return Response.json({});
-  }, () => {
-    directoryCalls += 1;
-    return Response.json([adminOperator]);
+  }, (uid) => {
+    accountReads += 1;
+    assert.equal(uid, 'other-uid');
+    return new Response(null, { status: 404 });
   });
   const token = await signIn();
   const [header, claims] = token.split('.');
@@ -120,33 +129,37 @@ test('rejects missing, invalid and unauthorized Firebase logins before calling G
     assert.equal(response.status, status);
   }
   assert.equal(githubCalls, 0);
-  assert.equal(directoryCalls, 1);
+  assert.equal(accountReads, 1);
 });
 
-test('uses current operator rights and denies GitHub access when the directory is unavailable', async (t) => {
+test('uses the current Firestore role and denies GitHub access when the account read fails', async (t) => {
   let githubCalls = 0;
-  let directoryResult;
+  let accountResult;
   respondToGitHub(t, () => {
     githubCalls += 1;
     return Response.json([]);
-  }, () => directoryResult());
+  }, () => accountResult());
 
   const token = await signIn();
   const request = () => editorRequest('pulls?state=open&base=main', token);
 
-  directoryResult = () => Response.json([adminOperator]);
-  assert.equal((await worker.fetch(request(), env)).status, 200);
+  for (const role of [{ integerValue: '1' }, { stringValue: '1' }]) {
+    accountResult = () => accountDocument(role);
+    assert.equal((await worker.fetch(request(), env)).status, 200);
+  }
 
-  directoryResult = () => Response.json([
-    { ...adminOperator, role_template_id: 50 },
-    { ...adminOperator, domain: 'excellis-ccs.eu' },
-    { ...adminOperator, user_uuid: 'other-uid' }
-  ]);
-  assert.equal((await worker.fetch(request(), env)).status, 403);
+  for (const scenario of [
+    () => accountDocument({ integerValue: '50' }),
+    () => accountDocument({ integerValue: '1' }, 'INTERNAL_EXCELLIS'),
+    () => new Response(null, { status: 403 })
+  ]) {
+    accountResult = scenario;
+    assert.equal((await worker.fetch(request(), env)).status, 403);
+  }
 
-  directoryResult = () => new Response(null, { status: 503 });
+  accountResult = () => new Response(null, { status: 503 });
   assert.equal((await worker.fetch(request(), env)).status, 503);
-  assert.equal(githubCalls, 1);
+  assert.equal(githubCalls, 2);
 });
 
 test('rejects GitHub redirects without forwarding the location', async (t) => {

@@ -37,7 +37,7 @@ export default {
     if (!uid) return editorError(401, 'Please sign in again');
 
     try {
-      if (!await hasTranslationEditorAccess(uid, authorization)) {
+      if (!await hasTranslationEditorAccess(uid, env.FIREBASE_PROJECT_ID, authorization)) {
         return editorError(403, 'Translation editor access denied');
       }
     } catch {

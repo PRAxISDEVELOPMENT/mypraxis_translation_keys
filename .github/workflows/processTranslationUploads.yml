@@ -91,8 +91,7 @@ jobs:
             i18n/source/translations.json \
             i18n/artifacts/generated/*.json \
             i18n/artifacts/reports \
-            i18n/uploads/incoming \
-            i18n/uploads/processed
+            i18n/uploads
 
           if git diff --cached --quiet; then
             echo "No main-branch upload changes to commit"
@@ -157,8 +156,7 @@ jobs:
           git add \
             i18n/artifacts/reports \
             i18n/proposals/pending \
-            i18n/uploads/incoming \
-            i18n/uploads/processed
+            i18n/uploads
 
           if git diff --cached --quiet; then
             echo "No processed upload changes to commit"

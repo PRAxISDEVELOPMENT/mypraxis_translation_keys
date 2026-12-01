@@ -17,7 +17,7 @@ function readJwtPart(value) {
 
 async function getPublicKey(keyId, now) {
   if (!cachedKeys || cachedKeys.expires <= now) {
-    const response = await fetch(keyUrl, { redirect: 'error' });
+    const response = await fetch(keyUrl, { redirect: 'manual' });
     if (!response.ok) throw new Error('Firebase public keys unavailable');
 
     const { keys } = await response.json();

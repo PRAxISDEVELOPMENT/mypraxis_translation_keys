@@ -3,7 +3,7 @@ const operatorsUrl = 'https://apiv2-internal.praxis-group.eu/crm/data/operators'
 export async function hasTranslationEditorAccess(uid, authorization) {
   const response = await fetch(operatorsUrl, {
     cache: 'no-store',
-    redirect: 'error',
+    redirect: 'manual',
     headers: {
       Accept: 'application/json',
       Application: 'MYPRAXIS',

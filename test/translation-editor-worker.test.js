@@ -55,6 +55,7 @@ async function signIn(fields = {}) {
 function respondToGitHub(t, respond, readOperators = () => Response.json([adminOperator])) {
   t.mock.method(globalThis, 'fetch', (input, options) => {
     const url = new URL(input);
+    assert.equal(options.redirect, 'manual');
     if (url.hostname === 'www.googleapis.com') {
       return Response.json({ keys: [publicKey] }, { headers: { 'Cache-Control': 'max-age=300' } });
     }
@@ -63,7 +64,6 @@ function respondToGitHub(t, respond, readOperators = () => Response.json([adminO
       assert.equal(url.pathname, '/crm/data/operators');
       assert.equal(options.headers.Application, 'MYPRAXIS');
       assert.match(options.headers.Authorization, /^Bearer ey/);
-      assert.equal(options.redirect, 'error');
       assert.equal(options.cache, 'no-store');
 
       return readOperators();
@@ -72,7 +72,6 @@ function respondToGitHub(t, respond, readOperators = () => Response.json([adminO
     assert.equal(url.origin, 'https://api.github.com');
     assert.ok(url.pathname.startsWith(`${repo}/`));
     assert.equal(options.headers.Authorization, 'Bearer test-secret');
-    assert.equal(options.redirect, 'error');
 
     return respond(url.pathname.slice(repo.length + 1), url.searchParams, options);
   });
@@ -148,6 +147,16 @@ test('uses current operator rights and denies GitHub access when the directory i
   directoryResult = () => new Response(null, { status: 503 });
   assert.equal((await worker.fetch(request(), env)).status, 503);
   assert.equal(githubCalls, 1);
+});
+
+test('rejects GitHub redirects without forwarding the location', async (t) => {
+  respondToGitHub(t, () => Response.redirect('https://redirect.example.test'));
+  const request = editorRequest('pulls?state=open&base=main', await signIn());
+
+  const response = await worker.fetch(request, env);
+
+  assert.equal(response.status, 502);
+  assert.equal(response.headers.has('Location'), false);
 });
 
 test('loads large editor files through their GitHub descriptor and keeps the response private', async (t) => {

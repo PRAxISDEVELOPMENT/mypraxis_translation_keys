@@ -16,11 +16,11 @@ function isEditorBranch(branch) {
   return branch === 'main' || proposalBranch.test(branch || '');
 }
 
-function requestGitHub(token, resource, method = 'GET', body, accept = 'application/vnd.github+json') {
-  return fetch(`${repoUrl}/${resource}`, {
+async function requestGitHub(token, resource, method = 'GET', body, accept = 'application/vnd.github+json') {
+  const response = await fetch(`${repoUrl}/${resource}`, {
     method,
     cache: 'no-store',
-    redirect: 'error',
+    redirect: 'manual',
     headers: {
       Accept: accept,
       Authorization: `Bearer ${token}`,
@@ -30,6 +30,12 @@ function requestGitHub(token, resource, method = 'GET', body, accept = 'applicat
     },
     body: body && JSON.stringify(body)
   });
+
+  if (response.status >= 300 && response.status < 400) {
+    throw new Error('Unexpected redirect from GitHub');
+  }
+
+  return response;
 }
 
 async function getEditorFile(token, resource, ref) {

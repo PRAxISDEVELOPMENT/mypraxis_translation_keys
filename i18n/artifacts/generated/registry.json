@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3835,
-    "uniqueKeys": 3835,
+    "totalEntries": 3853,
+    "uniqueKeys": 3853,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -27397,6 +27397,66 @@
       }
     },
     {
+      "key": "common.deleteInstallerInvitation",
+      "namespace": "common",
+      "leaf": "deleteInstallerInvitation",
+      "segments": [
+        "common",
+        "deleteInstallerInvitation"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3839
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Uitnodiging verwijderen",
+        "fr": "Supprimer l’invitation",
+        "en": "Delete invitation"
+      }
+    },
+    {
+      "key": "common.deleteInstallerInvitationConfirmation",
+      "namespace": "common",
+      "leaf": "deleteInstallerInvitationConfirmation",
+      "segments": [
+        "common",
+        "deleteInstallerInvitationConfirmation"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3840
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Je staat op het punt de uitnodiging voor {{email}} te verwijderen.",
+        "fr": "Vous êtes sur le point de supprimer l’invitation pour {{email}}.",
+        "en": "You are about to delete the invitation for {{email}}."
+      }
+    },
+    {
       "key": "common.deleteItem",
       "namespace": "common",
       "leaf": "deleteItem",
@@ -44529,6 +44589,66 @@
       }
     },
     {
+      "key": "common.installerInvitationDeleted",
+      "namespace": "common",
+      "leaf": "installerInvitationDeleted",
+      "segments": [
+        "common",
+        "installerInvitationDeleted"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3842
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Uitnodiging verwijderd.",
+        "fr": "Invitation supprimée.",
+        "en": "Invitation deleted."
+      }
+    },
+    {
+      "key": "common.installerInvitationUnavailable",
+      "namespace": "common",
+      "leaf": "installerInvitationUnavailable",
+      "segments": [
+        "common",
+        "installerInvitationUnavailable"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3843
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze uitnodiging is al gebruikt of verwijderd.",
+        "fr": "Cette invitation a déjà été utilisée ou supprimée.",
+        "en": "This invitation has already been used or deleted."
+      }
+    },
+    {
       "key": "common.installerLogoOnThePraxisRemoteMonitoringContract",
       "namespace": "common",
       "leaf": "installerLogoOnThePraxisRemoteMonitoringContract",
@@ -44647,6 +44767,306 @@
         "nl": "Installateursnummer",
         "fr": "Numéro de l'installateur",
         "en": "Installer number"
+      }
+    },
+    {
+      "key": "common.installerRegistrationCheckDetails",
+      "namespace": "common",
+      "leaf": "installerRegistrationCheckDetails",
+      "segments": [
+        "common",
+        "installerRegistrationCheckDetails"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3852
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Controleer de ingevulde gegevens en probeer opnieuw. Neem contact op met PRAxIS als het probleem blijft bestaan.",
+        "fr": "Vérifiez les données saisies et réessayez. Contactez PRAxIS si le problème persiste.",
+        "en": "Check the information you entered and try again. Contact PRAxIS if the problem persists."
+      }
+    },
+    {
+      "key": "common.installerRegistrationComplete",
+      "namespace": "common",
+      "leaf": "installerRegistrationComplete",
+      "segments": [
+        "common",
+        "installerRegistrationComplete"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3847
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Installateur geregistreerd",
+        "fr": "Installateur enregistré",
+        "en": "Installer registered"
+      }
+    },
+    {
+      "key": "common.installerRegistrationContactPraxis",
+      "namespace": "common",
+      "leaf": "installerRegistrationContactPraxis",
+      "segments": [
+        "common",
+        "installerRegistrationContactPraxis"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3851
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Neem contact op met PRAxIS.",
+        "fr": "Contactez PRAxIS.",
+        "en": "Contact PRAxIS."
+      }
+    },
+    {
+      "key": "common.installerRegistrationCustomerAccount",
+      "namespace": "common",
+      "leaf": "installerRegistrationCustomerAccount",
+      "segments": [
+        "common",
+        "installerRegistrationCustomerAccount"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3850
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Dit e-mailadres hoort al bij een klantenaccount",
+        "fr": "Cette adresse e-mail est déjà associée à un compte client",
+        "en": "This email address is already associated with a customer account"
+      }
+    },
+    {
+      "key": "common.installerRegistrationExistingAccount",
+      "namespace": "common",
+      "leaf": "installerRegistrationExistingAccount",
+      "segments": [
+        "common",
+        "installerRegistrationExistingAccount"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3849
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Met een bestaand account heeft de beheerder meteen toegang.",
+        "fr": "L’administrateur qui dispose déjà d’un compte peut y accéder immédiatement.",
+        "en": "Administrators with an existing account have immediate access."
+      }
+    },
+    {
+      "key": "common.installerRegistrationInvalidField",
+      "namespace": "common",
+      "leaf": "installerRegistrationInvalidField",
+      "segments": [
+        "common",
+        "installerRegistrationInvalidField"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3853
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Controleer de waarde in dit veld.",
+        "fr": "Vérifiez la valeur de ce champ.",
+        "en": "Check the value in this field."
+      }
+    },
+    {
+      "key": "common.installerRegistrationLinkExpired",
+      "namespace": "common",
+      "leaf": "installerRegistrationLinkExpired",
+      "segments": [
+        "common",
+        "installerRegistrationLinkExpired"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3845
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze uitnodiging is verlopen",
+        "fr": "Cette invitation a expiré",
+        "en": "This invitation has expired"
+      }
+    },
+    {
+      "key": "common.installerRegistrationLinkInvalid",
+      "namespace": "common",
+      "leaf": "installerRegistrationLinkInvalid",
+      "segments": [
+        "common",
+        "installerRegistrationLinkInvalid"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3844
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze uitnodigingslink is ongeldig of al gebruikt",
+        "fr": "Ce lien d’invitation est invalide ou a déjà été utilisé",
+        "en": "This invitation link is invalid or has already been used"
+      }
+    },
+    {
+      "key": "common.installerRegistrationNewAccount",
+      "namespace": "common",
+      "leaf": "installerRegistrationNewAccount",
+      "segments": [
+        "common",
+        "installerRegistrationNewAccount"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3848
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Is {{email}} nieuw bij MyPRAxIS? Dan ontvangt de beheerder een e-mail om een wachtwoord te kiezen.",
+        "fr": "Si {{email}} est une nouvelle adresse dans MyPRAxIS, l’administrateur recevra un e-mail pour choisir un mot de passe.",
+        "en": "If {{email}} is new to MyPRAxIS, the administrator will receive an email to set a password."
+      }
+    },
+    {
+      "key": "common.installerRegistrationRequestInvitation",
+      "namespace": "common",
+      "leaf": "installerRegistrationRequestInvitation",
+      "segments": [
+        "common",
+        "installerRegistrationRequestInvitation"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3846
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Vraag PRAxIS om een nieuwe uitnodiging.",
+        "fr": "Demandez une nouvelle invitation à PRAxIS.",
+        "en": "Ask PRAxIS for a new invitation."
       }
     },
     {
@@ -63370,6 +63790,36 @@
       }
     },
     {
+      "key": "common.processingStartedAt",
+      "namespace": "common",
+      "leaf": "processingStartedAt",
+      "segments": [
+        "common",
+        "processingStartedAt"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3837
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Verwerking gestart",
+        "fr": "Début du traitement",
+        "en": "Processing started"
+      }
+    },
+    {
       "key": "common.professionOfWifeHusband",
       "namespace": "common",
       "leaf": "professionOfWifeHusband",
@@ -65331,6 +65781,36 @@
       }
     },
     {
+      "key": "common.registerInstaller",
+      "namespace": "common",
+      "leaf": "registerInstaller",
+      "segments": [
+        "common",
+        "registerInstaller"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3838
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Installateur registreren",
+        "fr": "Inscrire un installateur",
+        "en": "Register installer"
+      }
+    },
+    {
       "key": "common.registerUser",
       "namespace": "common",
       "leaf": "registerUser",
@@ -65358,6 +65838,36 @@
         "nl": "Gebruiker registreren",
         "fr": "Enregistrer l'utilisateur",
         "en": "Register user"
+      }
+    },
+    {
+      "key": "common.registrations",
+      "namespace": "common",
+      "leaf": "registrations",
+      "segments": [
+        "common",
+        "registrations"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3836
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Registraties",
+        "fr": "Inscriptions",
+        "en": "Registrations"
       }
     },
     {
@@ -67566,6 +68076,36 @@
         "nl": "Code opnieuw verzenden",
         "fr": "Renvoyer le code",
         "en": "Resend code"
+      }
+    },
+    {
+      "key": "common.resendInstallerInvitationConfirmation",
+      "namespace": "common",
+      "leaf": "resendInstallerInvitationConfirmation",
+      "segments": [
+        "common",
+        "resendInstallerInvitationConfirmation"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3841
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Je staat op het punt de uitnodiging opnieuw te versturen naar {{email}}. De oude link vervalt en de nieuwe link is 48 uur geldig.",
+        "fr": "Vous êtes sur le point de renvoyer l’invitation à {{email}}. L’ancien lien sera invalidé et le nouveau lien sera valable 48 heures.",
+        "en": "You are about to resend the invitation to {{email}}. The old link will expire and the new link will be valid for 48 hours."
       }
     },
     {
@@ -115917,7 +116457,7 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2740
+      "keyCount": 2758
     },
     {
       "name": "confirmation",

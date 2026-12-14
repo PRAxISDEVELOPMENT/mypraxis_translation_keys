@@ -26989,5 +26989,75 @@
     "fr": "Vérifiez la valeur de ce champ.",
     "en": "Check the value in this field.",
     "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationContact",
+    "nl": "Neem contact op met {{contact}}.",
+    "fr": "Contactez {{contact}}.",
+    "en": "Contact {{contact}}.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationContactHr",
+    "nl": "HR",
+    "fr": "les RH",
+    "en": "HR",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationContactIfNeeded",
+    "nl": "Neem contact op met {{contact}} als de link niet werkt.",
+    "fr": "Contactez {{contact}} si le lien ne fonctionne pas.",
+    "en": "Contact {{contact}} if the link doesn’t work.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationContactSender",
+    "nl": "de afzender",
+    "fr": "l’expéditeur",
+    "en": "the sender",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationInvitationExpired",
+    "nl": "Deze link is verlopen.",
+    "fr": "Ce lien a expiré.",
+    "en": "This link has expired.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationInvitationInvalid",
+    "nl": "Deze link is ongeldig of werd al gebruikt.",
+    "fr": "Ce lien est non valide ou a déjà été utilisé.",
+    "en": "This link is invalid or has already been used.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationLinkInvalid",
+    "nl": "Link ongeldig",
+    "fr": "Lien non valide",
+    "en": "Invalid link",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationOpenInvitationEmail",
+    "nl": "Open de registratielink uit je uitnodigingsmail.",
+    "fr": "Ouvrez le lien d’inscription dans votre e-mail d’invitation.",
+    "en": "Open the registration link in your invitation email.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationRequestInvitation",
+    "nl": "Vraag {{contact}} om een nieuwe uitnodiging.",
+    "fr": "Pour une nouvelle invitation, contactez {{contact}}.",
+    "en": "Contact {{contact}} for a new invitation.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.registrationRetryInOneMinute",
+    "nl": "Probeer het over een minuut opnieuw.",
+    "fr": "Réessayez dans une minute.",
+    "en": "Try again in one minute.",
+    "applications": ["mypraxis_web"]
   }
 ]

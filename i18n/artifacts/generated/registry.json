@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3853,
-    "uniqueKeys": 3853,
+    "totalEntries": 3863,
+    "uniqueKeys": 3863,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -65841,6 +65841,306 @@
       }
     },
     {
+      "key": "common.registrationContact",
+      "namespace": "common",
+      "leaf": "registrationContact",
+      "segments": [
+        "common",
+        "registrationContact"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3854
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Neem contact op met {{contact}}.",
+        "fr": "Contactez {{contact}}.",
+        "en": "Contact {{contact}}."
+      }
+    },
+    {
+      "key": "common.registrationContactHr",
+      "namespace": "common",
+      "leaf": "registrationContactHr",
+      "segments": [
+        "common",
+        "registrationContactHr"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3855
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "HR",
+        "fr": "les RH",
+        "en": "HR"
+      }
+    },
+    {
+      "key": "common.registrationContactIfNeeded",
+      "namespace": "common",
+      "leaf": "registrationContactIfNeeded",
+      "segments": [
+        "common",
+        "registrationContactIfNeeded"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3856
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Neem contact op met {{contact}} als de link niet werkt.",
+        "fr": "Contactez {{contact}} si le lien ne fonctionne pas.",
+        "en": "Contact {{contact}} if the link doesn’t work."
+      }
+    },
+    {
+      "key": "common.registrationContactSender",
+      "namespace": "common",
+      "leaf": "registrationContactSender",
+      "segments": [
+        "common",
+        "registrationContactSender"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3857
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "de afzender",
+        "fr": "l’expéditeur",
+        "en": "the sender"
+      }
+    },
+    {
+      "key": "common.registrationInvitationExpired",
+      "namespace": "common",
+      "leaf": "registrationInvitationExpired",
+      "segments": [
+        "common",
+        "registrationInvitationExpired"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3858
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze link is verlopen.",
+        "fr": "Ce lien a expiré.",
+        "en": "This link has expired."
+      }
+    },
+    {
+      "key": "common.registrationInvitationInvalid",
+      "namespace": "common",
+      "leaf": "registrationInvitationInvalid",
+      "segments": [
+        "common",
+        "registrationInvitationInvalid"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3859
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze link is ongeldig of werd al gebruikt.",
+        "fr": "Ce lien est non valide ou a déjà été utilisé.",
+        "en": "This link is invalid or has already been used."
+      }
+    },
+    {
+      "key": "common.registrationLinkInvalid",
+      "namespace": "common",
+      "leaf": "registrationLinkInvalid",
+      "segments": [
+        "common",
+        "registrationLinkInvalid"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3860
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Link ongeldig",
+        "fr": "Lien non valide",
+        "en": "Invalid link"
+      }
+    },
+    {
+      "key": "common.registrationOpenInvitationEmail",
+      "namespace": "common",
+      "leaf": "registrationOpenInvitationEmail",
+      "segments": [
+        "common",
+        "registrationOpenInvitationEmail"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3861
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Open de registratielink uit je uitnodigingsmail.",
+        "fr": "Ouvrez le lien d’inscription dans votre e-mail d’invitation.",
+        "en": "Open the registration link in your invitation email."
+      }
+    },
+    {
+      "key": "common.registrationRequestInvitation",
+      "namespace": "common",
+      "leaf": "registrationRequestInvitation",
+      "segments": [
+        "common",
+        "registrationRequestInvitation"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3862
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Vraag {{contact}} om een nieuwe uitnodiging.",
+        "fr": "Pour une nouvelle invitation, contactez {{contact}}.",
+        "en": "Contact {{contact}} for a new invitation."
+      }
+    },
+    {
+      "key": "common.registrationRetryInOneMinute",
+      "namespace": "common",
+      "leaf": "registrationRetryInOneMinute",
+      "segments": [
+        "common",
+        "registrationRetryInOneMinute"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3863
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Probeer het over een minuut opnieuw.",
+        "fr": "Réessayez dans une minute.",
+        "en": "Try again in one minute."
+      }
+    },
+    {
       "key": "common.registrations",
       "namespace": "common",
       "leaf": "registrations",
@@ -116457,7 +116757,7 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2758
+      "keyCount": 2768
     },
     {
       "name": "confirmation",

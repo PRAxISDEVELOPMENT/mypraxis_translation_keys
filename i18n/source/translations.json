@@ -27167,7 +27167,7 @@
   },
   {
     "key": "common.vacationRequests",
-    "nl": "Verlofaanvragen",
+    "nl": "Verlofaanvragen ",
     "fr": "Demandes de congé",
     "en": "Vacation requests",
     "applications": ["mypraxis_web"]

@@ -7728,6 +7728,13 @@
     "applications": ["mypraxis_web"]
   },
   {
+    "key": "common.employees",
+    "nl": "Medewerkers",
+    "fr": "Collaborateurs",
+    "en": "Employees",
+    "applications": ["mypraxis_web"]
+  },
+  {
     "key": "common.enable",
     "nl": "Inschakelen",
     "fr": "Activer",
@@ -9706,6 +9713,62 @@
     "nl": "HTML",
     "fr": "HTML",
     "en": "HTML",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmApproveRegistration",
+    "nl": "Registratie goedkeuren",
+    "fr": "Approuver l’inscription",
+    "en": "Approve registration",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmApproveRegistrationConfirmation",
+    "nl": "Wilt u de registratie van {{employeeName}} goedkeuren?\nDe medewerker krijgt de status Actief.",
+    "fr": "Voulez-vous approuver l’inscription de {{employeeName}} ?\nLe collaborateur passera au statut Actif.",
+    "en": "Approve the registration for {{employeeName}}?\nThe employee’s status will change to Active.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmDeactivateEmployee",
+    "nl": "Medewerker deactiveren",
+    "fr": "Désactiver le collaborateur",
+    "en": "Deactivate employee",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmDeactivateEmployeeConfirmation",
+    "nl": "Wilt u {{employeeName}} deactiveren?\nDe medewerker krijgt de status Inactief.",
+    "fr": "Voulez-vous désactiver {{employeeName}} ?\nLe collaborateur passera au statut Inactif.",
+    "en": "Deactivate {{employeeName}}?\nThe employee’s status will change to Inactive.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmReactivateEmployee",
+    "nl": "Medewerker heractiveren",
+    "fr": "Réactiver le collaborateur",
+    "en": "Reactivate employee",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmReactivateEmployeeConfirmation",
+    "nl": "Wilt u {{employeeName}} heractiveren?\nDe medewerker krijgt opnieuw de status Actief.",
+    "fr": "Voulez-vous réactiver {{employeeName}} ?\nLe collaborateur repassera au statut Actif.",
+    "en": "Reactivate {{employeeName}}?\nThe employee’s status will change back to Active.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmRejectRegistration",
+    "nl": "Registratie afwijzen",
+    "fr": "Refuser l’inscription",
+    "en": "Reject registration",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmRejectRegistrationConfirmation",
+    "nl": "Wilt u de registratie van {{employeeName}} afwijzen?\nDe medewerker krijgt de status Inactief.",
+    "fr": "Voulez-vous refuser l’inscription de {{employeeName}} ?\nLe collaborateur passera au statut Inactif.",
+    "en": "Reject the registration for {{employeeName}}?\nThe employee’s status will change to Inactive.",
     "applications": ["mypraxis_web"]
   },
   {

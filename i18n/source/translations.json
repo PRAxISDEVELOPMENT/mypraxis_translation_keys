@@ -27122,5 +27122,54 @@
     "fr": "Réessayez dans une minute.",
     "en": "Try again in one minute.",
     "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.medicalCertificate",
+    "nl": "Medisch attest",
+    "fr": "Certificat médical",
+    "en": "Medical certificate",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.personnelFiles",
+    "nl": "Personeelsdossiers",
+    "fr": "Dossiers du personnel",
+    "en": "Personnel files",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.shiftSwaps",
+    "nl": "Dienstwissels",
+    "fr": "Échanges de gardes",
+    "en": "Shift swaps",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.sickReports",
+    "nl": "Ziekmeldingen",
+    "fr": "Arrêts maladie",
+    "en": "Sick reports",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.staffMember",
+    "nl": "Personeelslid",
+    "fr": "Membre du personnel",
+    "en": "Staff member",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.uuid",
+    "nl": "UUID",
+    "fr": "UUID",
+    "en": "UUID",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.vacationRequests",
+    "nl": "Verlofaanvragen",
+    "fr": "Demandes de congé",
+    "en": "Vacation requests",
+    "applications": ["mypraxis_web"]
   }
 ]

@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3872,
-    "uniqueKeys": 3872,
+    "totalEntries": 3879,
+    "uniqueKeys": 3879,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -51933,6 +51933,36 @@
       }
     },
     {
+      "key": "common.medicalCertificate",
+      "namespace": "common",
+      "leaf": "medicalCertificate",
+      "segments": [
+        "common",
+        "medicalCertificate"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3873
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Medisch attest",
+        "fr": "Certificat médical",
+        "en": "Medical certificate"
+      }
+    },
+    {
       "key": "common.medicalHelpNeeded",
       "namespace": "common",
       "leaf": "medicalHelpNeeded",
@@ -61423,6 +61453,36 @@
         "nl": "Personeelsfiche",
         "fr": "Dossier du personnel",
         "en": "Personnel file"
+      }
+    },
+    {
+      "key": "common.personnelFiles",
+      "namespace": "common",
+      "leaf": "personnelFiles",
+      "segments": [
+        "common",
+        "personnelFiles"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3874
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Personeelsdossiers",
+        "fr": "Dossiers du personnel",
+        "en": "Personnel files"
       }
     },
     {
@@ -72632,6 +72692,36 @@
       }
     },
     {
+      "key": "common.shiftSwaps",
+      "namespace": "common",
+      "leaf": "shiftSwaps",
+      "segments": [
+        "common",
+        "shiftSwaps"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3875
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Dienstwissels",
+        "fr": "Échanges de gardes",
+        "en": "Shift swaps"
+      }
+    },
+    {
       "key": "common.shortcutCoverage",
       "namespace": "common",
       "leaf": "shortcutCoverage",
@@ -72990,6 +73080,36 @@
         "nl": "Ziekte",
         "fr": "Malade",
         "en": "Sick"
+      }
+    },
+    {
+      "key": "common.sickReports",
+      "namespace": "common",
+      "leaf": "sickReports",
+      "segments": [
+        "common",
+        "sickReports"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3876
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Ziekmeldingen",
+        "fr": "Arrêts maladie",
+        "en": "Sick reports"
       }
     },
     {
@@ -74343,6 +74463,36 @@
         "nl": "Gegevens echtgenoot/echtgenote",
         "fr": "Coordonnées du conjoint/de la conjointe",
         "en": "Spouse details"
+      }
+    },
+    {
+      "key": "common.staffMember",
+      "namespace": "common",
+      "leaf": "staffMember",
+      "segments": [
+        "common",
+        "staffMember"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3877
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Personeelslid",
+        "fr": "Membre du personnel",
+        "en": "Staff member"
       }
     },
     {
@@ -82924,6 +83074,36 @@
       }
     },
     {
+      "key": "common.uuid",
+      "namespace": "common",
+      "leaf": "uuid",
+      "segments": [
+        "common",
+        "uuid"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3878
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "UUID",
+        "fr": "UUID",
+        "en": "UUID"
+      }
+    },
+    {
       "key": "common.vacation",
       "namespace": "common",
       "leaf": "vacation",
@@ -82951,6 +83131,36 @@
         "nl": "Vakantie",
         "fr": "Congé",
         "en": "Vacation"
+      }
+    },
+    {
+      "key": "common.vacationRequests",
+      "namespace": "common",
+      "leaf": "vacationRequests",
+      "segments": [
+        "common",
+        "vacationRequests"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3879
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Verlofaanvragen",
+        "fr": "Demandes de congé",
+        "en": "Vacation requests"
       }
     },
     {
@@ -117027,7 +117237,7 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2777
+      "keyCount": 2784
     },
     {
       "name": "confirmation",

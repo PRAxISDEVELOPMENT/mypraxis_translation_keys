@@ -3384,6 +3384,8 @@
   "info.settingCannotBeChangedBecauseNoMaintenanceInstallersWereFound",
   "info.sevenDaySignalMonitoringAfterSubscriptionEndDate",
   "info.SiaLevel3InfoText",
+  "info.sickReportCreateHelp",
+  "info.sickReportEditHelp",
   "info.someFunctionsAreCurrentlyAvailableOnlyOnOurWebApplication",
   "info.startAndEndTimes",
   "info.startContractWithoutDraft",

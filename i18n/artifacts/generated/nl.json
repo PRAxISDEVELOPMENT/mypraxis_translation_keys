@@ -3395,6 +3395,8 @@
     "settingCannotBeChangedBecauseNoMaintenanceInstallersWereFound": "Deze instelling kan niet worden gewijzigd omdat er geen onderhoudsinstallateurs zijn gevonden.",
     "sevenDaySignalMonitoringAfterSubscriptionEndDate": "Bij de stopzetting van een abonnement, zal na de vastgelegde einddatum een termijn van 7 dagen starten, tijdens dewelke actief zal gecontroleerd worden of op het epromnummer nog enig signaal gedetecteerd wordt. Als dit het geval is zal het epromnummer de status “terug actief voor facturatie” krijgen en terug in uw maandelijks overzicht van (voor facturatie) actieve epromnummers opgenomen worden.",
     "SiaLevel3InfoText": "Volgens onze gegevens stuurt het alarmpaneel de zoneteksten automatisch door (SIA NIVEAU 3). Hierdoor kunnen zones niet handmatig worden toegevoegd of gewijzigd.",
+    "sickReportCreateHelp": "Vul de startdatum en een opmerking in. De einddatum en het medisch attest kun je later toevoegen zolang je ziekmelding openstaat.",
+    "sickReportEditHelp": "Zolang je ziekmelding openstaat, kun je de einddatum invullen of wijzigen, je medisch attest uploaden en je opmerking aanvullen. De startdatum kan niet meer worden gewijzigd.",
     "someFunctionsAreCurrentlyAvailableOnlyOnOurWebApplication": "Sommige functies zijn momenteel alleen beschikbaar via onze webapplicatie.",
     "startAndEndTimes": "De begin- en eindtijd is het tijdstip waarop voor uw organisatie de wachtdienst dagelijks aanvangt en waarop dus de overgang gebeurt van de ene permanentietechnieker naar de andere.",
     "startContractWithoutDraft": "Start zonder gegevens uit een concept over te nemen.",

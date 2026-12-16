@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3879,
-    "uniqueKeys": 3879,
+    "totalEntries": 3881,
+    "uniqueKeys": 3881,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -102345,6 +102345,66 @@
       }
     },
     {
+      "key": "info.sickReportCreateHelp",
+      "namespace": "info",
+      "leaf": "sickReportCreateHelp",
+      "segments": [
+        "info",
+        "sickReportCreateHelp"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3880
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Vul de startdatum en een opmerking in. De einddatum en het medisch attest kun je later toevoegen zolang je ziekmelding openstaat.",
+        "fr": "Indiquez la date de début et ajoutez une remarque. Vous pouvez compléter la date de fin et joindre votre certificat médical ultérieurement, tant que votre déclaration de maladie reste ouverte.",
+        "en": "Enter the start date and add a comment. You can provide the end date and upload your medical certificate later, as long as your sick leave request remains open."
+      }
+    },
+    {
+      "key": "info.sickReportEditHelp",
+      "namespace": "info",
+      "leaf": "sickReportEditHelp",
+      "segments": [
+        "info",
+        "sickReportEditHelp"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3881
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Zolang je ziekmelding openstaat, kun je de einddatum invullen of wijzigen, je medisch attest uploaden en je opmerking aanvullen. De startdatum kan niet meer worden gewijzigd.",
+        "fr": "Tant que votre déclaration de maladie reste ouverte, vous pouvez ajouter ou modifier la date de fin, joindre votre certificat médical et compléter votre remarque. La date de début ne peut plus être modifiée.",
+        "en": "As long as your sick leave request remains open, you can add or change the end date, upload your medical certificate and update your comment. The start date can no longer be changed."
+      }
+    },
+    {
       "key": "info.someFunctionsAreCurrentlyAvailableOnlyOnOurWebApplication",
       "namespace": "info",
       "leaf": "someFunctionsAreCurrentlyAvailableOnlyOnOurWebApplication",
@@ -117258,7 +117318,7 @@
       "label": "Informatie",
       "description": "Ondersteunende teksten die extra context, uitleg of begeleiding bieden aan de gebruiker.",
       "status": "active",
-      "keyCount": 326
+      "keyCount": 328
     },
     {
       "name": "metadata",

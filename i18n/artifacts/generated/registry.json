@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3885,
-    "uniqueKeys": 3885,
+    "totalEntries": 3892,
+    "uniqueKeys": 3892,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -9791,6 +9791,36 @@
         "nl": "Goedkeuring vereist",
         "fr": "Approbation requise",
         "en": "Approval required"
+      }
+    },
+    {
+      "key": "common.approved",
+      "namespace": "common",
+      "leaf": "approved",
+      "segments": [
+        "common",
+        "approved"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3886
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Goedgekeurd",
+        "fr": "Approuvé",
+        "en": "Approved"
       }
     },
     {
@@ -42145,6 +42175,36 @@
       }
     },
     {
+      "key": "common.hrmNotes",
+      "namespace": "common",
+      "leaf": "hrmNotes",
+      "segments": [
+        "common",
+        "hrmNotes"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3887
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "HRM-notities",
+        "fr": "Notes RH",
+        "en": "HR notes"
+      }
+    },
+    {
       "key": "common.hrmReactivateEmployee",
       "namespace": "common",
       "leaf": "hrmReactivateEmployee",
@@ -48220,6 +48280,66 @@
         "nl": "Laat dit veld leeg om automatisch een EPROM-nummer toe te kennen. Bij handmatige invoer zijn exact 4 of 6 cijfers vereist.",
         "fr": "Laissez ce champ vide pour attribuer automatiquement un numéro EPROM. La saisie manuelle doit contenir exactement 4 ou 6 chiffres.",
         "en": "Leave this field empty to assign an EPROM number automatically. Manual entries must contain exactly 4 or 6 digits."
+      }
+    },
+    {
+      "key": "common.leaveRequestSortDescription",
+      "namespace": "common",
+      "leaf": "leaveRequestSortDescription",
+      "segments": [
+        "common",
+        "leaveRequestSortDescription"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3888
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Lopend verlof staat bovenaan. Daarna volgt komend verlof, met de dichtstbijzijnde startdatum eerst. De historiek staat onderaan, met de laatst aangemaakte aanvraag eerst.",
+        "fr": "Les congés en cours apparaissent en premier, suivis des congés à venir, en commençant par la date de début la plus proche. L’historique apparaît en dernier, de la demande la plus récente à la plus ancienne selon la date de création.",
+        "en": "Ongoing leave appears first, followed by upcoming leave with the nearest start date first. Past requests appear last, with the most recently created request first."
+      }
+    },
+    {
+      "key": "common.leaveType",
+      "namespace": "common",
+      "leaf": "leaveType",
+      "segments": [
+        "common",
+        "leaveType"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3889
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Verloftype",
+        "fr": "Type de congé",
+        "en": "Leave type"
       }
     },
     {
@@ -54957,6 +55077,36 @@
         "nl": "Nog geen gegevens ingevoerd",
         "fr": "Aucune donnée saisie",
         "en": "No data entered yet"
+      }
+    },
+    {
+      "key": "common.noEndDate",
+      "namespace": "common",
+      "leaf": "noEndDate",
+      "segments": [
+        "common",
+        "noEndDate"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3890
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Geen einddatum",
+        "fr": "Sans date de fin",
+        "en": "No end date"
       }
     },
     {
@@ -92528,6 +92678,66 @@
       }
     },
     {
+      "key": "error.leaveRequestOverlap",
+      "namespace": "error",
+      "leaf": "leaveRequestOverlap",
+      "segments": [
+        "error",
+        "leaveRequestOverlap"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3891
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze periode overlapt met een andere verlofaanvraag die in behandeling of goedgekeurd is.",
+        "fr": "Cette période chevauche celle d’une autre demande de congé en cours de traitement ou déjà approuvée.",
+        "en": "This period overlaps with another pending or approved leave request."
+      }
+    },
+    {
+      "key": "error.leaveRequestSingleYear",
+      "namespace": "error",
+      "leaf": "leaveRequestSingleYear",
+      "segments": [
+        "error",
+        "leaveRequestSingleYear"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3892
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "De startdatum en de einddatum van de verlofaanvraag moeten in hetzelfde kalenderjaar vallen.",
+        "fr": "Les dates de début et de fin du congé doivent se situer dans la même année civile.",
+        "en": "The start and end dates of the leave request must fall within the same calendar year."
+      }
+    },
+    {
       "key": "error.linkedCustomerCannotBeDeactivatedWhileLinked",
       "namespace": "error",
       "leaf": "linkedCustomerCannotBeDeactivatedWhileLinked",
@@ -117417,7 +117627,7 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2787
+      "keyCount": 2792
     },
     {
       "name": "confirmation",
@@ -117431,7 +117641,7 @@
       "label": "Fouten",
       "description": "Teksten voor situaties waarin een actie niet kan worden voltooid of onverwacht mislukt.",
       "status": "active",
-      "keyCount": 210
+      "keyCount": 212
     },
     {
       "name": "info",

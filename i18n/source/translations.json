@@ -27213,5 +27213,54 @@
     "fr": "Vous êtes sur le point d’annuler la demande de congé « {{type}} » ({{period}}).",
     "en": "You are about to cancel the leave request for {{type}} ({{period}}).",
     "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.approved",
+    "nl": "Goedgekeurd",
+    "fr": "Approuvé",
+    "en": "Approved",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.hrmNotes",
+    "nl": "HRM-notities",
+    "fr": "Notes RH",
+    "en": "HR notes",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.leaveRequestSortDescription",
+    "nl": "Lopend verlof staat bovenaan. Daarna volgt komend verlof, met de dichtstbijzijnde startdatum eerst. De historiek staat onderaan, met de laatst aangemaakte aanvraag eerst.",
+    "fr": "Les congés en cours apparaissent en premier, suivis des congés à venir, en commençant par la date de début la plus proche. L’historique apparaît en dernier, de la demande la plus récente à la plus ancienne selon la date de création.",
+    "en": "Ongoing leave appears first, followed by upcoming leave with the nearest start date first. Past requests appear last, with the most recently created request first.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.leaveType",
+    "nl": "Verloftype",
+    "fr": "Type de congé",
+    "en": "Leave type",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.noEndDate",
+    "nl": "Geen einddatum",
+    "fr": "Sans date de fin",
+    "en": "No end date",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "error.leaveRequestOverlap",
+    "nl": "Deze periode overlapt met een andere verlofaanvraag die in behandeling of goedgekeurd is.",
+    "fr": "Cette période chevauche celle d’une autre demande de congé en cours de traitement ou déjà approuvée.",
+    "en": "This period overlaps with another pending or approved leave request.",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "error.leaveRequestSingleYear",
+    "nl": "De startdatum en de einddatum van de verlofaanvraag moeten in hetzelfde kalenderjaar vallen.",
+    "fr": "Les dates de début et de fin du congé doivent se situer dans la même année civile.",
+    "en": "The start and end dates of the leave request must fall within the same calendar year.",
+    "applications": ["mypraxis_web"]
   }
 ]

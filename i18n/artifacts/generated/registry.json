@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3881,
-    "uniqueKeys": 3881,
+    "totalEntries": 3885,
+    "uniqueKeys": 3885,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -48223,6 +48223,36 @@
       }
     },
     {
+      "key": "common.leaveTypes",
+      "namespace": "common",
+      "leaf": "leaveTypes",
+      "segments": [
+        "common",
+        "leaveTypes"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3882
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Verloftypes",
+        "fr": "Types de congé",
+        "en": "Leave types"
+      }
+    },
+    {
       "key": "common.leavingPost",
       "namespace": "common",
       "leaf": "leavingPost",
@@ -67769,6 +67799,36 @@
       }
     },
     {
+      "key": "common.request",
+      "namespace": "common",
+      "leaf": "request",
+      "segments": [
+        "common",
+        "request"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3883
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Aanvragen",
+        "fr": "Demander",
+        "en": "Request"
+      }
+    },
+    {
       "key": "common.requested",
       "namespace": "common",
       "leaf": "requested",
@@ -68157,6 +68217,36 @@
         "nl": "In-/uit-test verwijderen",
         "fr": "Supprimer le 'En/Hors test'",
         "en": "Delete in-/out test"
+      }
+    },
+    {
+      "key": "common.requestToDeleteLeaveRequest",
+      "namespace": "common",
+      "leaf": "requestToDeleteLeaveRequest",
+      "segments": [
+        "common",
+        "requestToDeleteLeaveRequest"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3884
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Verlofaanvraag verwijderen",
+        "fr": "Supprimer la demande de congé",
+        "en": "Remove leave request"
       }
     },
     {
@@ -101648,6 +101738,36 @@
       }
     },
     {
+      "key": "info.requestToDeleteLeaveRequest",
+      "namespace": "info",
+      "leaf": "requestToDeleteLeaveRequest",
+      "segments": [
+        "info",
+        "requestToDeleteLeaveRequest"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3885
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "U staat op het punt om de verlofaanvraag voor {{type}} ({{period}}) te annuleren.",
+        "fr": "Vous êtes sur le point d’annuler la demande de congé « {{type}} » ({{period}}).",
+        "en": "You are about to cancel the leave request for {{type}} ({{period}})."
+      }
+    },
+    {
       "key": "info.requestToDeleteZones",
       "namespace": "info",
       "leaf": "requestToDeleteZones",
@@ -117297,7 +117417,7 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2784
+      "keyCount": 2787
     },
     {
       "name": "confirmation",
@@ -117318,7 +117438,7 @@
       "label": "Informatie",
       "description": "Ondersteunende teksten die extra context, uitleg of begeleiding bieden aan de gebruiker.",
       "status": "active",
-      "keyCount": 328
+      "keyCount": 329
     },
     {
       "name": "metadata",

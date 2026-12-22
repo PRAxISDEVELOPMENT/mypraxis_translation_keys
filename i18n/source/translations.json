@@ -27185,5 +27185,33 @@
     "fr": "Tant que votre déclaration de maladie reste ouverte, vous pouvez ajouter ou modifier la date de fin, joindre votre certificat médical et compléter votre remarque. La date de début ne peut plus être modifiée.",
     "en": "As long as your sick leave request remains open, you can add or change the end date, upload your medical certificate and update your comment. The start date can no longer be changed.",
     "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.leaveTypes",
+    "nl": "Verloftypes",
+    "fr": "Types de congé",
+    "en": "Leave types",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.request",
+    "nl": "Aanvragen",
+    "fr": "Demander",
+    "en": "Request",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.requestToDeleteLeaveRequest",
+    "nl": "Verlofaanvraag verwijderen",
+    "fr": "Supprimer la demande de congé",
+    "en": "Remove leave request",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "info.requestToDeleteLeaveRequest",
+    "nl": "U staat op het punt om de verlofaanvraag voor {{type}} ({{period}}) te annuleren.",
+    "fr": "Vous êtes sur le point d’annuler la demande de congé « {{type}} » ({{period}}).",
+    "en": "You are about to cancel the leave request for {{type}} ({{period}}).",
+    "applications": ["mypraxis_web"]
   }
 ]

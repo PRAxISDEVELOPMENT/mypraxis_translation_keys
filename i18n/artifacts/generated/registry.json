@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3896,
-    "uniqueKeys": 3896,
+    "totalEntries": 3904,
+    "uniqueKeys": 3904,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -17095,6 +17095,36 @@
         "nl": "Controleren",
         "fr": "Vérification",
         "en": "Checking"
+      }
+    },
+    {
+      "key": "common.checkRetainment",
+      "namespace": "common",
+      "leaf": "checkRetainment",
+      "segments": [
+        "common",
+        "checkRetainment"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3897
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Inhoudingsplicht controleren",
+        "fr": "Vérifier l’obligation de retenue",
+        "en": "Check withholding obligation"
       }
     },
     {
@@ -38396,6 +38426,36 @@
       }
     },
     {
+      "key": "common.fiscal",
+      "namespace": "common",
+      "leaf": "fiscal",
+      "segments": [
+        "common",
+        "fiscal"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3898
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Fiscaal",
+        "fr": "Fiscal",
+        "en": "Tax"
+      }
+    },
+    {
       "key": "common.fitWidth",
       "namespace": "common",
       "leaf": "fitWidth",
@@ -55897,6 +55957,36 @@
       }
     },
     {
+      "key": "common.noRetainmentRequired",
+      "namespace": "common",
+      "leaf": "noRetainmentRequired",
+      "segments": [
+        "common",
+        "noRetainmentRequired"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3901
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Geen inhoudingsplicht",
+        "fr": "Aucune retenue obligatoire",
+        "en": "No withholding required"
+      }
+    },
+    {
       "key": "common.noSms",
       "namespace": "common",
       "leaf": "noSms",
@@ -61151,6 +61241,36 @@
         "nl": "Per oproep",
         "fr": "Par appel",
         "en": "Per call"
+      }
+    },
+    {
+      "key": "common.percentage",
+      "namespace": "common",
+      "leaf": "percentage",
+      "segments": [
+        "common",
+        "percentage"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3903
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Percentage",
+        "fr": "Pourcentage",
+        "en": "Percentage"
       }
     },
     {
@@ -69944,6 +70064,36 @@
       }
     },
     {
+      "key": "common.retainmentRequired",
+      "namespace": "common",
+      "leaf": "retainmentRequired",
+      "segments": [
+        "common",
+        "retainmentRequired"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3900
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Inhoudingsplicht",
+        "fr": "Retenue obligatoire",
+        "en": "Withholding required"
+      }
+    },
+    {
       "key": "common.reverseOrder",
       "namespace": "common",
       "leaf": "reverseOrder",
@@ -74492,6 +74642,36 @@
         "nl": "Serie-nummer",
         "fr": "Numéro de série",
         "en": "SN number"
+      }
+    },
+    {
+      "key": "common.social",
+      "namespace": "common",
+      "leaf": "social",
+      "segments": [
+        "common",
+        "social"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3899
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Sociaal",
+        "fr": "Social",
+        "en": "Social security"
       }
     },
     {
@@ -83521,6 +83701,36 @@
         "nl": "Gevalideerd",
         "fr": "Validé",
         "en": "Validated"
+      }
+    },
+    {
+      "key": "common.validUntil",
+      "namespace": "common",
+      "leaf": "validUntil",
+      "segments": [
+        "common",
+        "validUntil"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3902
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Geldig tot",
+        "fr": "Valable jusqu’au",
+        "en": "Valid until"
       }
     },
     {
@@ -92585,6 +92795,36 @@
         "nl": "Ongeldig gegevenstype voor parameter '{{param}}'.",
         "fr": "Type de données non valide pour le paramètre '{{param}}'.",
         "en": "Invalid data type for parameter '{{param}}'."
+      }
+    },
+    {
+      "key": "error.invalidEnterpriseNumber",
+      "namespace": "error",
+      "leaf": "invalidEnterpriseNumber",
+      "segments": [
+        "error",
+        "invalidEnterpriseNumber"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3904
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Voer een geldig ondernemingsnummer in.",
+        "fr": "Saisissez un numéro d’entreprise valide.",
+        "en": "Enter a valid enterprise number."
       }
     },
     {
@@ -117747,7 +117987,7 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2794
+      "keyCount": 2801
     },
     {
       "name": "confirmation",
@@ -117761,7 +118001,7 @@
       "label": "Fouten",
       "description": "Teksten voor situaties waarin een actie niet kan worden voltooid of onverwacht mislukt.",
       "status": "active",
-      "keyCount": 213
+      "keyCount": 214
     },
     {
       "name": "info",

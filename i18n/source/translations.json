@@ -27290,5 +27290,61 @@
     "fr": "Cette demande de congé n’est plus en attente et ne peut plus être approuvée ni refusée.",
     "en": "This leave request is no longer pending and cannot be approved or rejected.",
     "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.checkRetainment",
+    "nl": "Inhoudingsplicht controleren",
+    "fr": "Vérifier l’obligation de retenue",
+    "en": "Check withholding obligation",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.fiscal",
+    "nl": "Fiscaal",
+    "fr": "Fiscal",
+    "en": "Tax",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.social",
+    "nl": "Sociaal",
+    "fr": "Social",
+    "en": "Social security",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.retainmentRequired",
+    "nl": "Inhoudingsplicht",
+    "fr": "Retenue obligatoire",
+    "en": "Withholding required",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.noRetainmentRequired",
+    "nl": "Geen inhoudingsplicht",
+    "fr": "Aucune retenue obligatoire",
+    "en": "No withholding required",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.validUntil",
+    "nl": "Geldig tot",
+    "fr": "Valable jusqu’au",
+    "en": "Valid until",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.percentage",
+    "nl": "Percentage",
+    "fr": "Pourcentage",
+    "en": "Percentage",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "error.invalidEnterpriseNumber",
+    "nl": "Voer een geldig ondernemingsnummer in.",
+    "fr": "Saisissez un numéro d’entreprise valide.",
+    "en": "Enter a valid enterprise number.",
+    "applications": ["mypraxis_web"]
   }
 ]

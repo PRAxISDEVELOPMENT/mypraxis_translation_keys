@@ -15,8 +15,8 @@
     "unknown"
   ],
   "totals": {
-    "sourceEntries": 3892,
-    "uniqueKeys": 3892,
+    "sourceEntries": 3896,
+    "uniqueKeys": 3896,
     "namespaces": 11,
     "warnings": 0,
     "errors": 0,
@@ -28,9 +28,9 @@
   "namespaces": {
     "applicationNames": 15,
     "authentication": 121,
-    "common": 2792,
-    "confirmation": 16,
-    "error": 212,
+    "common": 2794,
+    "confirmation": 17,
+    "error": 213,
     "info": 329,
     "metadata": 0,
     "notification": 16,
@@ -42,7 +42,7 @@
     "documenten": 0,
     "mypraxis_app": 1045,
     "mypraxis_data": 0,
-    "mypraxis_web": 2930,
+    "mypraxis_web": 2934,
     "unknown": 697
   },
   "warningCounts": {},

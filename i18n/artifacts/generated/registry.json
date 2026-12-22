@@ -9,8 +9,8 @@
     "review-required"
   ],
   "summary": {
-    "totalEntries": 3892,
-    "uniqueKeys": 3892,
+    "totalEntries": 3896,
+    "uniqueKeys": 3896,
     "namespaces": 11,
     "applications": 5,
     "duplicateKeys": 0,
@@ -14626,6 +14626,36 @@
         "nl": "Annuleren",
         "fr": "Annuler",
         "en": "Cancel"
+      }
+    },
+    {
+      "key": "common.cancelLeaveRequest",
+      "namespace": "common",
+      "leaf": "cancelLeaveRequest",
+      "segments": [
+        "common",
+        "cancelLeaveRequest"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3893
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Verlofaanvraag annuleren",
+        "fr": "Annuler la demande de congé",
+        "en": "Cancel leave request"
       }
     },
     {
@@ -33539,6 +33569,36 @@
         "nl": "Om uw registratie als medewerker te voltooien, hebben we nog enkele gegevens nodig.",
         "fr": "Pour finaliser votre inscription en tant que collaborateur, nous avons besoin de quelques informations supplémentaires.",
         "en": "To complete your registration as an employee, we need a few more details."
+      }
+    },
+    {
+      "key": "common.employeeRemark",
+      "namespace": "common",
+      "leaf": "employeeRemark",
+      "segments": [
+        "common",
+        "employeeRemark"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3894
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Opmerking personeelslid",
+        "fr": "Remarque du membre du personnel",
+        "en": "Employee note"
       }
     },
     {
@@ -88674,6 +88734,36 @@
       }
     },
     {
+      "key": "confirmation.cancelEmployeeLeaveRequest",
+      "namespace": "confirmation",
+      "leaf": "cancelEmployeeLeaveRequest",
+      "segments": [
+        "confirmation",
+        "cancelEmployeeLeaveRequest"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3895
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "U staat op het punt om de verlofaanvraag van {{employee}} voor {{type}} ({{period}}) te annuleren.",
+        "fr": "Vous êtes sur le point d’annuler la demande de congé de {{employee}} pour la période suivante : {{period}} (type de congé : {{type}}).",
+        "en": "You are about to cancel the leave request for {{employee}} ({{type}}, {{period}})."
+      }
+    },
+    {
       "key": "confirmation.confirmDailyExcelReport",
       "namespace": "confirmation",
       "leaf": "confirmDailyExcelReport",
@@ -92675,6 +92765,36 @@
         "nl": "Vast nummer 1 of gsm nummer 1 is een verplicht veld",
         "fr": "Vous êtes obligé de remplir le champ 'Numéro ligne fixe 1' ou 'numéro mobile 1'.",
         "en": "Landline number 1 or mobile phone number 1 is a required field"
+      }
+    },
+    {
+      "key": "error.leaveRequestNotPending",
+      "namespace": "error",
+      "leaf": "leaveRequestNotPending",
+      "segments": [
+        "error",
+        "leaveRequestNotPending"
+      ],
+      "applications": [
+        "mypraxis_web"
+      ],
+      "namespaceStatus": "active",
+      "sourceEntries": [
+        3896
+      ],
+      "duplicateCount": 1,
+      "duplicateValuesDiffer": false,
+      "missingLocales": [],
+      "status": {
+        "nl": "approved",
+        "fr": "approved",
+        "en": "approved"
+      },
+      "reviewRequiredLocales": [],
+      "resolved": {
+        "nl": "Deze verlofaanvraag is niet meer in behandeling en kan niet meer worden goedgekeurd of geweigerd.",
+        "fr": "Cette demande de congé n’est plus en attente et ne peut plus être approuvée ni refusée.",
+        "en": "This leave request is no longer pending and cannot be approved or rejected."
       }
     },
     {
@@ -117627,21 +117747,21 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2792
+      "keyCount": 2794
     },
     {
       "name": "confirmation",
       "label": "Bevestiging",
       "description": "Teksten waarmee gebruikers een keuze, actie of toestemming expliciet bevestigen.",
       "status": "active",
-      "keyCount": 16
+      "keyCount": 17
     },
     {
       "name": "error",
       "label": "Fouten",
       "description": "Teksten voor situaties waarin een actie niet kan worden voltooid of onverwacht mislukt.",
       "status": "active",
-      "keyCount": 212
+      "keyCount": 213
     },
     {
       "name": "info",

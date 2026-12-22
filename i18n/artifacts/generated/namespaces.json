@@ -21,21 +21,21 @@
       "label": "Algemeen",
       "description": "Algemene interface-teksten die op meerdere plaatsen binnen de applicatie worden hergebruikt.",
       "status": "active",
-      "keyCount": 2792
+      "keyCount": 2794
     },
     {
       "name": "confirmation",
       "label": "Bevestiging",
       "description": "Teksten waarmee gebruikers een keuze, actie of toestemming expliciet bevestigen.",
       "status": "active",
-      "keyCount": 16
+      "keyCount": 17
     },
     {
       "name": "error",
       "label": "Fouten",
       "description": "Teksten voor situaties waarin een actie niet kan worden voltooid of onverwacht mislukt.",
       "status": "active",
-      "keyCount": 212
+      "keyCount": 213
     },
     {
       "name": "info",

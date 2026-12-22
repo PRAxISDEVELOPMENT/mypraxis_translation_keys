@@ -27262,5 +27262,33 @@
     "fr": "Les dates de début et de fin du congé doivent se situer dans la même année civile.",
     "en": "The start and end dates of the leave request must fall within the same calendar year.",
     "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.cancelLeaveRequest",
+    "nl": "Verlofaanvraag annuleren",
+    "fr": "Annuler la demande de congé",
+    "en": "Cancel leave request",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "common.employeeRemark",
+    "nl": "Opmerking personeelslid",
+    "fr": "Remarque du membre du personnel",
+    "en": "Employee note",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "confirmation.cancelEmployeeLeaveRequest",
+    "nl": "U staat op het punt om de verlofaanvraag van {{employee}} voor {{type}} ({{period}}) te annuleren.",
+    "fr": "Vous êtes sur le point d’annuler la demande de congé de {{employee}} pour la période suivante : {{period}} (type de congé : {{type}}).",
+    "en": "You are about to cancel the leave request for {{employee}} ({{type}}, {{period}}).",
+    "applications": ["mypraxis_web"]
+  },
+  {
+    "key": "error.leaveRequestNotPending",
+    "nl": "Deze verlofaanvraag is niet meer in behandeling en kan niet meer worden goedgekeurd of geweigerd.",
+    "fr": "Cette demande de congé n’est plus en attente et ne peut plus être approuvée ni refusée.",
+    "en": "This leave request is no longer pending and cannot be approved or rejected.",
+    "applications": ["mypraxis_web"]
   }
 ]
